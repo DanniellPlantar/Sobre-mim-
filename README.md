@@ -1,13 +1,13 @@
 <div align="center"><!-- BANNER ANIMADO -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:07111F,45:123B5D,100:00D4FF&text=DANIEL%20SILVA&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=DEVELOPER%20%7C%20AUTOMATION%20%7C%20INNOVATION&descAlignY=58&animation=fadeIn" /><!-- TEXTO ANIMADO -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:07111F,45:123B5D,100:00D4FF&text=DANNIELL%20SILVA&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=DEVELOPER%20%7C%20AUTOMATION%20%7C%20INNOVATION&descAlignY=58&animation=fadeIn" /><!-- TEXTO ANIMADO -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=5CE1FF&center=true&vCenter=true&width=700&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es+reais.;Desenvolvendo.+Automatizando.+Evoluindo.;Tecnologia+com+prop%C3%B3sito." alt="Typing SVG" />
 </a>
 <a href="https://github.com/danniellplantar">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=VISITAS%20AO%20PERFIL&color=0891b2&style=for-the-badge" alt="Visualizações do perfil" />
+  <img src="https://komarev.com/ghpvc/?username=danniellplantar&label=VISITAS%20AO%20PERFIL&color=0891b2&style=for-the-badge" alt="Visualizações do perfil" />
 </a>
 <a href="https://github.com/danniellplantar?tab=followers">
-  <img src="https://img.shields.io/github/followers/SEU_USUARIO?style=for-the-badge&color=123B5D&label=SEGUIDORES" alt="Seguidores" />
+  <img src="https://img.shields.io/github/followers/danniellplantar?style=for-the-badge&color=123B5D&label=SEGUIDORES" alt="Seguidores" />
 </a></div><img align="right" alt="Animação de computador" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />👨‍💻 Olá, eu sou Daniel!
 Sou profissional de TI e entusiasta de desenvolvimento, inovação e tecnologia aplicada a problemas reais.
 
