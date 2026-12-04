@@ -6,8 +6,8 @@
 
 ### `DESENVOLVIMENTO • INTELIGÊNCIA • AUTOMAÇÃO • INOVAÇÃO`
 
-![Profile Views](https://komarev.com/ghpvc/?username=SEU_USUARIO&color=00D084&style=flat-square&label=PROFILE+VISITS)
-![Followers](https://img.shields.io/github/followers/SEU_USUARIO?style=flat-square&color=00D084&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=danniellplantar&color=00D084&style=flat-square&label=PROFILE+VISITS)
+![Followers](https://img.shields.io/github/followers/danniellplantar?style=flat-square&color=00D084&label=FOLLOWERS)
 
 **Não espero a tecnologia mudar o mundo. Gosto de construir coisas que ajudam a mudar.**
 
